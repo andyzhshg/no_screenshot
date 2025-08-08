@@ -30,3 +30,6 @@ flutter:
         pluginClass: NoScreenshotPlugin
       macos:
         pluginClass: MacOSNoScreenshotPlugin
+      windows:
+        pluginClass: NoScreenshotPluginCApi
+        # fileName: no_screenshot_plugin.cpp
